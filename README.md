@@ -74,3 +74,11 @@ GitHub Actions 的 `Build desktop packages` 工作流在平台原生运行器上
 本机复用钥匙串配置时，可设置 `APPLE_KEYCHAIN_PROFILE=WorldAIVideo-notary` 后执行 `npm run dist:mac`。凭据保存在本机钥匙串。最新已公证 Apple Silicon DMG 保留于 `release/WorldModel-Studio-Latest-mac-arm64.dmg`。
 
 Landing Page 源码位于 `landing/`，运行 `npm run landing:preview` 本地预览。页面使用应用截图和本机生成的 15 秒视频示例，支持中文、英文和日文。GitHub Pages 由 `Publish landing page` 工作流发布。
+
+## Notice for users in the European Union (EU)
+
+The maintainer offers this community release free of charge for education, research and personal experimentation. This describes the maintainer’s non-commercial distribution. Your rights to use, modify and redistribute the software are governed by the applicable licenses.
+
+Back up important files before running experimental workflows. Use copies of your data and review any permissions you grant. Where a feature runs commands, automates a browser or modifies a system, test it in an isolated environment first. Verify AI-generated output before acting on it. If you enable an external service, review which files, prompts or other data it receives.
+
+The software and any pre-built binaries are provided “as is” to the extent permitted by applicable law. Your mandatory rights under EU law remain unaffected.
